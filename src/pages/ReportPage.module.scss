@@ -1,0 +1,94 @@
+.page {
+  padding: 1rem;
+  direction: rtl;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.filterBtn {
+  padding: 5px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--text-secondary);
+  transition: all 0.15s;
+
+  &.active {
+    background: var(--green);
+    color: white;
+    border-color: var(--green);
+  }
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.statBox {
+  background: var(--surface);
+  border-radius: 10px;
+  padding: 0.75rem 0.5rem;
+  text-align: center;
+}
+
+.statLabel {
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.statValue {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+
+  &.green { color: var(--green); }
+  &.blue  { color: var(--blue); }
+}
+
+.reportPre {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 1rem;
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--text-primary);
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 1rem;
+  direction: rtl;
+  text-align: right;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actionBtn {
+  flex: 1;
+  padding: 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card-bg);
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--text-primary);
+  transition: background 0.15s;
+
+  &:hover {
+    background: var(--surface);
+  }
+}
